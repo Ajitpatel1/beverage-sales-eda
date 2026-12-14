@@ -177,34 +177,29 @@ beverage-sales-eda/
 <img width="594" height="468" alt="image" src="https://github.com/user-attachments/assets/5d237571-9057-482e-8fc1-d4e5d2072710" />
 
 
-![Company Revenue Analysis](screenshots/company_revenue.png)
-
 ### 2. Yearly Sales Comparison
 
 <img width="646" height="479" alt="image" src="https://github.com/user-attachments/assets/e95338f3-6254-444f-bae3-e0de3a5cf887" />
 
 
-![Yearly Sales Comparison](screenshots/yearly_sales.png)
 
 ### 3. Company Sales Contribution
 
 <img width="497" height="452" alt="image" src="https://github.com/user-attachments/assets/9188c296-90a3-4f46-b7c5-f9958204b5e6" />
 
 
-![Company Sales Contribution](screenshots/company_contribution.png)
+
 
 ### 4. Product-wise Sales Analysis
 
 <img width="725" height="491" alt="image" src="https://github.com/user-attachments/assets/713d67dc-cc32-49d4-841f-8922699c7e46" />
 
-![Product-wise Sales](screenshots/product_sales.png)
 
 ### 5. Top 10 Revenue Generating States
 
 <img width="725" height="369" alt="image" src="https://github.com/user-attachments/assets/f51482db-21fa-4bb5-b067-bbd22093b067" />
 
 
-![Top 10 States](screenshots/state_sales.png)
 
 ---
 
